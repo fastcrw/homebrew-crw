@@ -1,7 +1,7 @@
 class CrwServer < Formula
   desc "Firecrawl-compatible web scraper API server"
   homepage "https://github.com/fastcrw/crw"
-  version "0.55.4"
+  version "0.56.0"
   license "AGPL-3.0"
 
   on_macos do

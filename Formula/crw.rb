@@ -1,28 +1,28 @@
 class Crw < Formula
   desc "Web scraper built for AI agents — scrape any URL to markdown in one command"
   homepage "https://github.com/fastcrw/crw"
-  version "0.62.1"
+  version "0.62.2"
   license "AGPL-3.0"
 
   on_macos do
     on_arm do
       url "https://github.com/fastcrw/crw/releases/download/v#{version}/crw-darwin-arm64.tar.gz"
-      sha256 "3bb5d61815136117f0e11166249c58199561ff85e3dec7f4474a01aac92c0b25"
+      sha256 "a409f99303c5c8b8cf16ccf037072a32fda19f295f9a712c445ad541fea71fda"
     end
     on_intel do
       url "https://github.com/fastcrw/crw/releases/download/v#{version}/crw-darwin-x64.tar.gz"
-      sha256 "c5bad8d9c64cc51abc0eec92787b6d6f53a1c9ba39c2b4ca4b7757a4d59d28d6"
+      sha256 "6fd93512232d314d98afee8060fb26a55fce127f2795d6a77101d746f7b183a5"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/fastcrw/crw/releases/download/v#{version}/crw-linux-arm64.tar.gz"
-      sha256 "b25ee0978dd10d351ddaaaf1fbe533cac17a14c7fad052d942f605ec4063de92"
+      sha256 "cc9e6a7bc0cd68c24919c32338863a401954e3de269a68feefd6fa31f458a036"
     end
     on_intel do
       url "https://github.com/fastcrw/crw/releases/download/v#{version}/crw-linux-x64.tar.gz"
-      sha256 "92de2aaf6f1287798c4517a434c68355348965215dff4ec22b6bed2d2e0b1588"
+      sha256 "5d13d31d63f95ca485a5bc283dbc7485144d1b878300164d43f1d7695bb1071a"
     end
   end
 
